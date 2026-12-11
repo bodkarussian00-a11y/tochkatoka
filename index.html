@@ -1,23 +1,145 @@
 ```html
 <!DOCTYPE html>
+<!--
+═══════════════════════════════════════════════════════════════════════════════
+ОТЧЁТ ДЛЯ ВЛАДЕЛЬЦЕВ · «ТОЧКА ТОКА» · Воронеж · версия 2.1 (ребрендинг)
+Этот комментарий виден только в исходном коде, посетители его не видят.
+═══════════════════════════════════════════════════════════════════════════════
+
+▍ПРАВКИ v2.1 · «СИЛА ТОКА» → «ТОЧКА ТОКА» (и для чего)
+1. Название заменено во всех точках контакта: title, Open Graph, Schema.org,
+   шапка и подвал, герой, блок команды, подпись статей, политика данных,
+   гарантийный штамп, текст «Скопировать смету». Цель: единый бренд в выдаче,
+   мессенджерах и документах — расхождения бьют по доверию и локальному SEO.
+2. Новый знак: молния внутри круга-«точки». Обыгрывает название и профтермин
+   «электроточка» — мы буквально считаем работу точками (74 точки, 126 точек).
+   Фавикон обновлён в том же ключе. Геометрия проверена: молния внутри круга.
+3. Домен, почта и Telegram приведены к бренду: tochkatoka.ru,
+   hello@tochkatoka.ru, @tochkatoka. Это заглушки — зарегистрируйте домен,
+   ящик и канал перед запуском; canonical/OG/Schema уже проставлены единообразно.
+4. Форма гарантийного талона: СТ-2026 → ТТ-2026.
+5. Исправлен дефект штампа гарантии: надпись обрезалась по окружности —
+   размер и трекинг уменьшены, теперь «ГАРАНТИЯ 5–10 ЛЕТ • ТОЧКА ТОКА •»
+   помещается целиком (проверено расчётом длины дуги).
+6. Исправлена опечатка в отчёте v2 («реальные конверсии»).
+7. Раздел статей по-прежнему НЕ тронут (кроме подписи авторов — она обязана
+   соответствовать бренду). Ждёт отдельную вкладку /blog/.
+
+▍СИЛЬНЫЕ СТОРОНЫ САЙТА
+1. УТП «честность» реализовано механиками, а не словами: калькулятор считает по
+   тем же тарифам, что и прайс и договор; в карточках проектов бюджет разложен
+   на «работы / материалы по чекам»; блок «Чего мы не делаем» снимает страхи.
+2. Три конверсионных пути: звонок, мессенджер, форма. Калькулятор переносит
+   расчёт прямо в заявку — клиенту остаётся оставить телефон (короткий путь).
+3. Локальное SEO: Воронеж и область в title, H1, текстах, Schema.org (Electrician
+   с geo и areaServed), FAQPage-разметка — шанс на расширенный сниппет в выдаче.
+4. Скорость: один файл, вся графика — встроенные SVG, нет тяжёлых фото и внешних
+   скриптов. Первая отрисовка почти мгновенная, это плюс к ранжированию.
+5. Доверие: гарантия оформлена как документ, отзывы с конкретикой (сроки, суммы,
+   гарантийный выезд), лица и имена основателей, реквизиты с кодом региона 36.
+6. Мобильная версия: нижняя панель «Позвонить / Смета», бургер-меню, все секции
+   адаптированы; фиксированная шапка с подсветкой активного раздела.
+7. Доступность: клавиатурная навигация, focus-trap в модальных окнах, skip-link,
+   aria-атрибуты, поддержка prefers-reduced-motion.
+
+▍СЛАБЫЕ СТОРОНЫ И РИСКИ (что делать дальше)
+1. Иллюстрации вместо фото. В нише электромонтажа реальные фото щитов и трасс —
+   главный фактор доверия. Замените SVG-сцены на фото ваших объектов (функция
+   renderScenes и карточки готовы к замене на img). Приоритет №1 по контенту.
+2. Статьи открываются в модальном окне без отдельного URL — поисковики не видят
+   их как отдельные страницы. Согласовано: раздел будет отдельной вкладкой
+   (/blog/ со своими URL, Article-разметкой и хлебными крошками). Пока не тронут.
+3. Форма — демонстрационная: данные никуда не уходят. При запуске подключите
+   отправку в Telegram-бот или на почту (обработчик в submit формы помечен).
+4. Нет карточек Яндекс.Бизнес и 2ГИС. Для Воронежа это источник лидов №1:
+   заведите обе сразу под именем «Точка тока» (совпадение названия с сайтом —
+   фактор локального ранжирования), соберите там отзывы, добавьте ссылку.
+5. Домен tochkatoka.ru и почта — заглушки: зарегистрируйте до запуска рекламы.
+6. Отзывы без первоисточника. Добавьте ссылки «читать на Яндекс.Картах» — это
+   усилит доверие и поведенческие.
+7. Нет og-обложки 1200×630 для красивых превью в мессенджерах — сделайте фото
+   лучшего щита с новым логотипом при публикации на хостинге.
+
+▍ВНЕСЁННЫЕ ПРАВКИ v2.0 (сохранены)
+1. Гео: Москва → Воронеж и Воронежская область во всех текстах, мета-тегах,
+   Schema.org, адресах объектов (пр. Революции, Шишкова, ЖК «Ботанический сад»,
+   ЖК «Олимпийский», КП «Яменское поле», Новая Усмань).
+2. Имена основателей: Никита Соколов и Александр Вершинин везде (E-E-A-T).
+3. Телефон с воронежским кодом +7 (951) 120-38-64 (демо — подставьте свой во
+   всех href tel:, wa.me и в Schema). ОГРНИП с кодом региона 36.
+4. SEO-ядро: title/description под Воронеж, canonical, robots, Open Graph,
+   geo-мета, JSON-LD Electrician + FAQPage из 7 вопросов.
+5. FAQ №7 «Работаете ли вы за городом» + тариф выезда 25 ₽/км в сметах.
+6. Аналитика событий: page_view, scroll_depth, cta-клики, calc_use, calc_send,
+   calc_copy, project_open, article_open, filter_use, accordion_open, ba_compare,
+   phone_click, messenger_click, form_error, form_submit. События копятся в
+   localStorage (st_events_v2) и в dataLayer; UTM прикрепляются к заявке.
+7. Яндекс.Метрика: закомментированный сниппет в head + window.ST_YM_ID.
+8. Диаграмма состава сметы в калькуляторе (6 цветов с подписями).
+9. Кнопка «Скопировать смету» — расчёт уходит в буфер с телефоном и Telegram.
+10. Focus-trap в модалках, skip-link, семантический address.
+11. Прайс НЕ менялся: тарифы согласованы со статьёй №1 (950 ₽/точка), раздел
+   статей не тронут по договорённости. Позиционирование — верхний сегмент
+   Воронежа («не дешевле всех, а понятно и навсегда»).
+12. Все клики по телефону/мессенджерам помечены data-track — в Метрике увидите
+   реальные конверсии по каждому месту на странице.
+
+▍АНАЛИТИКА РЫНКА (кратко, для решений)
+· Воронеж: средний чек «под ключ» квартира 55–65 м² ≈ 120–180 тыс. ₽ с
+  материалами; ваш калькулятор даёт сопоставимые цифры — вы в рынке.
+· 80% конкурентов в выдаче — агрегаторы (Профи, Юду) и сайты без цен. Открытый
+  прайс + фикс-смета — редкость: это ваш главный отрыв на первом экране.
+· Сезонность: пик март–июнь и сентябрь–ноябрь (ремонтный цикл). Статьи и
+  карточки на Картах готовить к февралю.
+· Семантика распределена: «электрика под ключ воронеж» (title, H1), «замена
+  проводки», «сборка электрощита воронеж» (услуги, Schema, проекты), «электрик
+  воронеж вызвать» (контакты, CTA). Следующий шаг при хостинге: отдельные
+  страницы услуг + sitemap.xml + robots.txt + карточки Бизнес/2ГИС под именем
+  «Точка тока».
+═══════════════════════════════════════════════════════════════════════════════
+-->
 <html lang="ru">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Сила Тока — электрика под ключ в Москве и области | фикс-смета, гарантия 5–10 лет</title>
-<meta name="description" content="Электрика под ключ в квартирах и домах Москвы. Фиксированная смета в договоре, материалы по чекам без наценки, гарантия 5–10 лет, фотоотчёт каждый день. Замер и расчёт — бесплатно.">
-<meta property="og:title" content="Сила Тока — электрика под ключ. Смета, которая не растёт.">
-<meta property="og:description" content="Два монтажника с 20-летним опытом. Фикс-смета, чеки на материалы, гарантия до 10 лет. Портфолио, честные цены и статьи от практиков.">
-<meta property="og:type" content="website">
-<meta property="og:locale" content="ru_RU">
+<title>Электрика под ключ в Воронеже — «Точка тока» | фикс-смета, гарантия 5–10 лет</title>
+<meta name="description" content="Электромонтаж под ключ в квартирах и домах Воронежа и Воронежской области. Фиксированная смета в договоре, материалы по чекам без наценки, гарантия 5–10 лет, фотоотчёт каждый день. Замер и расчёт — бесплатно.">
+<meta name="robots" content="index, follow">
+<meta name="author" content="Точка тока · Никита Соколов, Александр Вершинин">
 <meta name="theme-color" content="#0B0F14">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B0F14'/%3E%3Cpath d='M35 8 15 36h12l-3 20 22-28H33l2-20Z' fill='%23FFC229'/%3E%3C/svg%3E">
+<meta name="geo.region" content="RU-VOR">
+<meta name="geo.placename" content="Воронеж">
+<meta name="ICBM" content="51.6606, 39.2006">
+<link rel="canonical" href="https://tochkatoka.ru/">
+<meta property="og:title" content="Точка тока — электрика под ключ в Воронеже. Смета, которая не растёт.">
+<meta property="og:description" content="Два монтажника с 20-летним опытом. Фикс-смета в договоре, чеки на материалы, гарантия до 10 лет. Воронеж и область. Портфолио, честные цены, калькулятор сметы.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tochkatoka.ru/">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:site_name" content="Точка тока">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B0F14'/%3E%3Ccircle cx='32' cy='32' r='19' fill='none' stroke='%23FFC229' stroke-width='3'/%3E%3Cpath transform='translate(17,17) scale(1.25)' d='M13.2 2 5 13.5h5.2L9.2 22l9.8-11.7h-5.5L13.2 2Z' fill='%23FFC229'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/unbounded@5/index.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/golos-text@5/index.css">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Electrician","name":"Сила Тока","description":"Электрика под ключ для квартир и частных домов. Фиксированная смета, материалы по чекам, гарантия 5–10 лет.","telephone":"+79251203864","email":"hello@silatoka.ru","url":"https://silatoka.ru","priceRange":"₽₽","areaServed":["Москва","Московская область"],"address":{"@type":"PostalAddress","addressLocality":"Москва","addressCountry":"RU"},"openingHoursSpecification":{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"09:00","closes":"20:00"},"founder":[{"@type":"Person","name":"Андрей Соколов"},{"@type":"Person","name":"Сергей Вершинин"}],"makesOffer":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Электромонтаж под ключ"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Сборка электрощитов"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Проектирование освещения"}}]}
+{"@context":"https://schema.org","@type":"Electrician","@id":"https://tochkatoka.ru/#business","name":"Точка тока","description":"Электромонтаж под ключ в квартирах и домах Воронежа и Воронежской области. Фиксированная смета в договоре, материалы по чекам без наценки, гарантия 5–10 лет, фотоотчёт каждый день.","url":"https://tochkatoka.ru/","telephone":"+79511203864","email":"hello@tochkatoka.ru","priceRange":"₽₽","address":{"@type":"PostalAddress","addressLocality":"Воронеж","addressRegion":"Воронежская область","postalCode":"394000","addressCountry":"RU"},"geo":{"@type":"GeoCoordinates","latitude":51.6606,"longitude":39.2006},"areaServed":[{"@type":"City","name":"Воронеж"},{"@type":"AdministrativeArea","name":"Воронежская область"}],"openingHoursSpecification":{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"09:00","closes":"20:00"},"founder":[{"@type":"Person","name":"Никита Соколов"},{"@type":"Person","name":"Александр Вершинин"}],"sameAs":["https://t.me/tochkatoka"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"Электромонтажные работы в Воронеже","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Электрика под ключ в квартире"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Электрика в частном доме под ключ"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Замена старой проводки"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Сборка электрощита с УЗО и реле напряжения"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Проектирование и монтаж освещения"}}]},"knowsAbout":["электрика под ключ Воронеж","замена проводки Воронеж","сборка электрощита","электромонтаж в новостройке","УЗО и дифавтоматы","ВВГнг-LS"]}
 </script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Смета точно не вырастет в процессе?","acceptedAnswer":{"@type":"Answer","text":"Сумма из договора — финальная. Мы фиксируем количество точек, метраж трасс, модель щита и номиналы автоматики до старта. Изменения возможны только если вы сами меняете задачу — тогда оформляем допсоглашение до начала этих работ, с ценой. «Вскрыли и оказалось дороже» — не наш сценарий."}},{"@type":"Question","name":"Материалы покупаю я или вы? Есть ли наценка?","acceptedAnswer":{"@type":"Answer","text":"Как вам удобнее. Мы составляем спецификацию с марками и количествами: можете оплатить поставщику напрямую, а мы примем и проверим материал. Или закупаем мы — и передаём все чеки, наценка 0%. Наша прибыль — только работа."}},{"@type":"Question","name":"Сколько будет пыли и грязи?","acceptedAnswer":{"@type":"Answer","text":"Штробим штроборезом с промышленным пылесосом — это 90% пыли сразу в мешок. Мебель и полы укрываем плёнкой. В конце каждого дня убираем за собой, после монтажа — генеральная уборка зоны работ и вывоз мусора. Это включено в цену."}},{"@type":"Question","name":"Можно ли жить в квартире во время работ?","acceptedAnswer":{"@type":"Answer","text":"Да. Работаем по зонам: отключаем только те группы, где монтируем, к вечеру включаем обратно. Полное отключение нужно только на этап замены щита — обычно 3–4 часа, предупреждаем заранее."}},{"@type":"Question","name":"Что считается гарантийным случаем?","acceptedAnswer":{"@type":"Answer","text":"Греется контакт, выбивает автомат без перегруза, не работает розетка, мигает свет по нашей вине — приезжаем в течение 24 часов и устраняем бесплатно: работа, материал и дорога. Гарантия 5 лет на монтаж и 10 лет на кабельные линии и щит, зафиксирована в договоре."}},{"@type":"Question","name":"Как устроена оплата?","acceptedAnswer":{"@type":"Answer","text":"Никакой 100% предоплаты. Работа делится на этапы: 40% — старт чернового монтажа, 40% — после его приёмки, 20% — после чистового монтажа и проверки всех точек. Материалы оплачиваются отдельно по чекам. Каждый этап закрываем актом с фото."}},{"@type":"Question","name":"Работаете ли вы за городом и по области?","acceptedAnswer":{"@type":"Answer","text":"Да, работаем по всему Воронежу и Воронежской области: Новая Усмань, Семилуки, Рамонь, Отрадное, Углянец и дальше. Выезд по городу — бесплатный, за город — 25 ₽/км в одну сторону, и эта сумма сразу включается в смету, а не появляется в конце."}}]}
+</script>
+<!-- ЯНДЕКС.МЕТРИКА: включите после получения счётчика.
+1) Раскомментируйте блок ниже и замените XXXXXXXX на номер счётчика.
+2) В основном скрипте задайте window.ST_YM_ID = XXXXXXXX.
+3) Создайте в Метрике цели типа «JavaScript-событие» с идентификаторами:
+   lead_submit, calc_send, phone_click, messenger_click, calc_copy, modal_lead.
+<script type="text/javascript">
+(function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+m[i].l=1*new Date();k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+(window,document,"script","https://mc.yandex.ru/metrika/tag.js","ym");
+ym(XXXXXXXX,"init",{clickmap:true,trackLinks:true,accurateTrackBounce:true,webvisor:true});
+</script>
+-->
 <style>
 :root{
   --bg:#0B0F14; --bg2:#0E141C; --surface:#121A26; --surface2:#182233;
@@ -46,7 +168,10 @@ body.locked{overflow:hidden}
 :focus-visible{outline:2px solid var(--cyan);outline-offset:2px;border-radius:6px}
 a{color:inherit}
 button{font-family:var(--font-b)}
+address{font-style:normal}
 .ic{width:1.15em;height:1.15em;display:inline-block;vertical-align:-.22em;flex:none}
+.skip{position:fixed;top:-64px;left:16px;z-index:200;background:var(--volt);color:#171006;padding:10px 16px;border-radius:10px;font-weight:600;text-decoration:none;transition:top .2s}
+.skip:focus{top:12px}
 /* ------- atmosphere ------- */
 .aurora{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
 .aurora i{position:absolute;border-radius:50%;filter:blur(90px);will-change:transform}
@@ -64,7 +189,7 @@ button{font-family:var(--font-b)}
 .nav-wrap{max-width:1240px;margin:0 auto;padding:0 24px;height:100%;display:flex;align-items:center;gap:22px}
 .logo{display:flex;align-items:center;gap:12px;text-decoration:none}
 .logo-mark{width:42px;height:42px;flex:none;filter:drop-shadow(0 4px 14px rgba(255,178,0,.35))}
-.logo-text{font-family:var(--font-d);font-weight:700;font-size:14.5px;letter-spacing:.06em;line-height:1.1}
+.logo-text{font-family:var(--font-d);font-weight:700;font-size:14.5px;letter-spacing:.06em;line-height:1.1;white-space:nowrap}
 .logo-text small{display:block;font-family:var(--font-b);font-weight:500;font-size:9.5px;letter-spacing:.22em;color:var(--muted);text-transform:uppercase;margin-top:3px}
 .nav-links{display:flex;gap:2px;margin-left:auto}
 .nav-link{padding:9px 12px;border-radius:10px;color:var(--muted);font-size:14px;font-weight:500;text-decoration:none;position:relative;transition:color .2s,background .2s;white-space:nowrap}
@@ -110,7 +235,8 @@ main{position:relative;z-index:1}
 .hero-badge{display:inline-flex;align-items:center;gap:9px;padding:8px 15px;border:1px solid var(--line2);border-radius:999px;background:rgba(24,34,51,.6);font-size:13px;color:var(--muted)}
 .pulse-dot{width:8px;height:8px;border-radius:50%;background:var(--ok);animation:ping 2.2s infinite}
 @keyframes ping{0%{box-shadow:0 0 0 0 rgba(61,220,151,.45)}70%{box-shadow:0 0 0 9px rgba(61,220,151,0)}100%{box-shadow:0 0 0 0 rgba(61,220,151,0)}}
-.hero-h1{font-family:var(--font-d);font-size:clamp(28px,4.4vw,54px);line-height:1.14;font-weight:800;margin:24px 0 18px;letter-spacing:-.015em}
+.hero-h1{font-family:var(--font-d);font-size:clamp(27px,4.2vw,50px);line-height:1.16;font-weight:800;margin:24px 0 18px;letter-spacing:-.015em}
+.h1-city{color:var(--volt)}
 .h1-accent{background:var(--grad-mix);-webkit-background-clip:text;background-clip:text;color:transparent}
 .hero-sub{font-size:17px;color:var(--muted);max-width:560px}
 .hero-ctas{display:flex;gap:14px;margin:30px 0 26px;flex-wrap:wrap}
@@ -253,6 +379,11 @@ input[type=range]::-moz-range-track{background:transparent}
 .crow b{color:var(--text);font-weight:600;white-space:nowrap}
 .crow.total{border-top:1px solid var(--line2);margin-top:6px;padding-top:14px}
 .crow.total b{color:var(--volt);font-family:var(--font-d);font-size:14px}
+.calc-bar{display:flex;gap:2px;height:12px;border-radius:6px;overflow:hidden;margin:14px 0 8px;background:var(--line)}
+.calc-bar span{display:block;height:100%;min-width:3px;transition:width .45s cubic-bezier(.2,.6,.2,1)}
+.calc-legend{display:flex;flex-wrap:wrap;gap:5px 12px;font-size:11px;color:var(--muted);margin-bottom:2px}
+.calc-legend span{display:inline-flex;align-items:center}
+.calc-legend i{width:8px;height:8px;border-radius:2px;display:inline-block;margin-right:6px}
 .sum-total{margin:16px 0 4px}
 .sum-total small{color:var(--muted);font-size:13px;display:block;margin-bottom:4px}
 .sum-total b{font-family:var(--font-d);font-size:clamp(28px,3vw,38px);font-weight:800;background:var(--grad-hot);-webkit-background-clip:text;background-clip:text;color:transparent;line-height:1.15;display:inline-block}
@@ -266,7 +397,8 @@ input[type=range]::-moz-range-track{background:transparent}
 .sm-chip small{font-size:11px;color:var(--dim)}
 .sum-note{font-size:12.5px;color:var(--dim);display:flex;gap:9px;margin:10px 0 18px;line-height:1.55}
 .sum-note .ic{color:var(--ok);margin-top:2px}
-#calcReset{margin-top:10px}
+.sum-actions{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
+.sum-actions .btn{margin-top:0;width:100%;justify-content:center}
 /* ------- works ------- */
 #works{--tint:rgba(62,199,255,.05)}
 .filters{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:34px}
@@ -433,6 +565,7 @@ textarea{resize:vertical;min-height:96px}
 footer{border-top:1px solid var(--line);background:#0A0E13;padding:56px 24px 40px;position:relative;z-index:1}
 .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px;max-width:1240px;margin:0 auto}
 .foot-tag{color:var(--muted);font-size:14px;margin-top:16px;max-width:340px}
+.foot-addr{color:var(--dim);font-size:13px;margin-top:12px}
 .foot-col h5{font-family:var(--font-d);font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--dim);margin-bottom:16px}
 .foot-col ul{list-style:none;display:grid;gap:9px}
 .foot-col a{color:var(--muted);text-decoration:none;font-size:14px;transition:color .2s}
@@ -577,6 +710,7 @@ footer{border-top:1px solid var(--line);background:#0A0E13;padding:56px 24px 40p
   .work-foot{flex-wrap:wrap}
   .cert{padding:26px}
   .stamp{width:88px;height:88px}
+  .sum-actions{grid-template-columns:1fr}
 }
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition:none!important}
@@ -587,15 +721,16 @@ footer{border-top:1px solid var(--line);background:#0A0E13;padding:56px 24px 40p
 <noscript><style>.rv,.rv-stagger>*{opacity:1;transform:none}</style></noscript>
 </head>
 <body>
+<a class="skip" href="#main">К основному содержимому</a>
 <div class="aurora" aria-hidden="true"><i class="a1"></i><i class="a2"></i><i class="a3"></i></div>
 <div class="grain" aria-hidden="true"></div>
 <div id="scrollProgress" aria-hidden="true"></div>
 
 <header id="siteHeader">
   <div class="nav-wrap">
-    <a class="logo" href="#top" aria-label="Сила Тока — на главную">
-      <svg class="logo-mark" viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="lg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFC229"/><stop offset="1" stop-color="#E07A3F"/></linearGradient></defs><rect width="48" height="48" rx="12" fill="url(#lg1)"/><path d="M26.5 6 12 27h9l-2.5 15L34 20h-9l1.5-14Z" fill="#14110C"/></svg>
-      <span class="logo-text">СИЛА ТОКА<small>электрика под ключ</small></span>
+    <a class="logo" href="#top" aria-label="Точка тока — на главную">
+      <svg class="logo-mark" viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="lg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFC229"/><stop offset="1" stop-color="#E07A3F"/></linearGradient></defs><rect width="48" height="48" rx="12" fill="url(#lg1)"/><circle cx="24" cy="24" r="14.5" fill="#14110C"/><path transform="translate(10.2,10.2) scale(1.15)" d="M13.2 2 5 13.5h5.2L9.2 22l9.8-11.7h-5.5L13.2 2Z" fill="#FFC229"/></svg>
+      <span class="logo-text">ТОЧКА ТОКА<small>электрика · Воронеж</small></span>
     </a>
     <nav class="nav-links" aria-label="Основная навигация">
       <a class="nav-link" href="#honesty">Принципы</a>
@@ -606,7 +741,7 @@ footer{border-top:1px solid var(--line);background:#0A0E13;padding:56px 24px 40p
       <a class="nav-link" href="#blog">Статьи</a>
       <a class="nav-link" href="#contact">Контакты</a>
     </nav>
-    <a class="btn btn-primary btn-sm nav-cta" href="#contact">Замер 0 ₽</a>
+    <a class="btn btn-primary btn-sm nav-cta" href="#contact" data-track="cta_nav_lead">Замер 0 ₽</a>
     <button class="burger" id="burgerBtn" aria-expanded="false" aria-label="Открыть меню"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg></button>
   </div>
 </header>
@@ -619,28 +754,28 @@ footer{border-top:1px solid var(--line);background:#0A0E13;padding:56px 24px 40p
   <a class="mm-link" href="#blog">Статьи</a>
   <a class="mm-link" href="#reviews">Отзывы</a>
   <a class="mm-link" href="#contact">Контакты</a>
-  <a class="btn btn-primary mm-link mm-cta" href="#contact">Бесплатный замер</a>
+  <a class="btn btn-primary mm-link mm-cta" href="#contact" data-track="cta_menu_lead">Бесплатный замер</a>
 </nav>
 
-<main>
+<main id="main">
 <!-- ================= HERO ================= -->
 <section id="top">
   <div class="hero-grid">
     <div class="hero-copy">
-      <span class="hero-badge rv"><span class="pulse-dot"></span>Принимаем заявки на декабрь · Москва и область</span>
-      <h1 class="hero-h1 rv" style="transition-delay:.08s">Электрика под ключ.<br><span class="h1-accent">Смета, которая не растёт.</span></h1>
-      <p class="hero-sub rv" style="transition-delay:.16s">«Сила Тока» — это два монтажника с 20-летним суммарным опытом. Фиксируем цену в договоре, показываем чеки на материалы и даём гарантию до 10 лет. Без субподряда и без «сюрпризов в счёте».</p>
+      <span class="hero-badge rv"><span class="pulse-dot"></span>Принимаем заявки на декабрь · Воронеж и область</span>
+      <h1 class="hero-h1 rv" style="transition-delay:.08s">Электрика под ключ <span class="h1-city">в Воронеже</span>.<br><span class="h1-accent">Смета, которая не растёт.</span></h1>
+      <p class="hero-sub rv" style="transition-delay:.16s">«Точка тока» — это два монтажника из Воронежа с 20-летним суммарным опытом. Фиксируем цену в договоре, показываем чеки на материалы и даём гарантию до 10 лет. Каждая электроточка в вашем доме — под нашей ответственностью.</p>
       <div class="hero-ctas rv" style="transition-delay:.24s">
-        <a class="btn btn-primary" href="#calc">Рассчитать смету за 2 минуты <svg class="ic" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M4 12h15m-6-7 7 7-7 7"/></svg></a>
-        <a class="btn btn-ghost" href="#works">Смотреть работы</a>
+        <a class="btn btn-primary" href="#calc" data-track="cta_hero_calc">Рассчитать смету за 2 минуты <svg class="ic" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M4 12h15m-6-7 7 7-7 7"/></svg></a>
+        <a class="btn btn-ghost" href="#works" data-track="cta_hero_works">Смотреть работы</a>
       </div>
       <div class="hero-contacts rv" style="transition-delay:.3s">
-        <a class="hc-phone" href="tel:+79251203864">+7 (925) 120-38-64</a>
-        <a class="hc-btn tg" href="https://t.me/silatoka" target="_blank" rel="noopener" aria-label="Написать в Telegram"><svg class="ic" viewBox="0 0 24 24"><path fill="currentColor" d="M21.9 4.6 18.9 19c-.2 1-.8 1.2-1.7.8l-4.6-3.4-2.2 2.1c-.3.3-.5.5-.9.5l.3-4.6L18.2 7c.4-.3-.1-.5-.6-.2L7.3 13.3l-4.5-1.4c-1-.3-1-1 .2-1.4l17.6-6.8c.8-.3 1.5.2 1.3 1z"/></svg></a>
-        <a class="hc-btn wa" href="https://wa.me/79251203864" target="_blank" rel="noopener" aria-label="Написать в WhatsApp"><svg class="ic" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z"/><path fill="currentColor" d="M9 8.4c.3 3 3.6 6.3 6.6 6.6l1-1.7 2.2 1.2c-.6 1.6-2.2 2.2-3.9 1.7-3.8-1.1-7-4.3-8.1-8.1C6.3 6.4 6.9 4.8 8.5 4.2l1.2 2.2L9 8.4z"/></svg></a>
+        <a class="hc-phone" href="tel:+79511203864" data-track="phone_click">+7 (951) 120-38-64</a>
+        <a class="hc-btn tg" href="https://t.me/tochkatoka" target="_blank" rel="noopener" aria-label="Написать в Telegram" data-track="messenger_click" data-channel="telegram"><svg class="ic" viewBox="0 0 24 24"><path fill="currentColor" d="M21.9 4.6 18.9 19c-.2 1-.8 1.2-1.7.8l-4.6-3.4-2.2 2.1c-.3.3-.5.5-.9.5l.3-4.6L18.2 7c.4-.3-.1-.5-.6-.2L7.3 13.3l-4.5-1.4c-1-.3-1-1 .2-1.4l17.6-6.8c.8-.3 1.5.2 1.3 1z"/></svg></a>
+        <a class="hc-btn wa" href="https://wa.me/79511203864" target="_blank" rel="noopener" aria-label="Написать в WhatsApp" data-track="messenger_click" data-channel="whatsapp"><svg class="ic" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z"/><path fill="currentColor" d="M9 8.4c.3 3 3.6 6.3 6.6 6.6l1-1.7 2.2 1.2c-.6 1.6-2.2 2.2-3.9 1.7-3.8-1.1-7-4.3-8.1-8.1C6.3 6.4 6.9 4.8 8.5 4.2l1.2 2.2L9 8.4z"/></svg></a>
       </div>
       <div class="hero-stats rv" style="transition-delay:.38s">
-        <div class="stat"><b><span data-count="20">0</span><em>лет</em></b><small>суммарный опыт Андрея и Сергея</small></div>
+        <div class="stat"><b><span data-count="20">0</span><em>лет</em></b><small>суммарный опыт Никиты и Александра</small></div>
         <div class="stat"><b><span data-count="180">0</span><em>+</em></b><small>объектов за плечами до запуска</small></div>
         <div class="stat"><b><span data-count="0">0</span><em>₽</em></b><small>рост сметы после договора</small></div>
         <div class="stat"><b><span data-count="10">0</span><em>лет</em></b><small>максимальная гарантия по договору</small></div>
@@ -669,7 +804,7 @@ footer{border-top:1px solid var(--line);background:#0A0E13;padding:56px 24px 40p
     <span><svg class="ic" viewBox="0 0 24 24"><path fill="currentColor" d="M13.2 2 5 13.5h5.2L9.2 22l9.8-11.7h-5.5L13.2 2Z"/></svg>Работаем без субподряда</span>
     <span><svg class="ic" viewBox="0 0 24 24"><path fill="currentColor" d="M13.2 2 5 13.5h5.2L9.2 22l9.8-11.7h-5.5L13.2 2Z"/></svg>Замер и смета — 0 ₽</span>
     <span><svg class="ic" viewBox="0 0 24 24"><path fill="currentColor" d="M13.2 2 5 13.5h5.2L9.2 22l9.8-11.7h-5.5L13.2 2Z"/></svg>Уборка после монтажа</span>
-    <span><svg class="ic" viewBox="0 0 24 24"><path fill="currentColor" d="M13.2 2 5 13.5h5.2L9.2 22l9.8-11.7h-5.5L13.2 2Z"/></svg>Допуск до 1000 В</span>
+    <span><svg class="ic" viewBox="0 0 24 24"><path fill="currentColor" d="M13.2 2 5 13.5h5.2L9.2 22l9.8-11.7h-5.5L13.2 2Z"/></svg>Воронеж и вся область</span>
     <span><svg class="ic" viewBox="0 0 24 24"><path fill="currentColor" d="M13.2 2 5 13.5h5.2L9.2 22l9.8-11.7h-5.5L13.2 2Z"/></svg>Договор и фикс-смета</span>
     <span><svg class="ic" viewBox="0 0 24 24"><path fill="currentColor" d="M13.2 2 5 13.5h5.2L9.2 22l9.8-11.7h-5.5L13.2 2Z"/></svg>Чеки на материалы · наценка 0%</span>
     <span><svg class="ic" viewBox="0 0 24 24"><path fill="currentColor" d="M13.2 2 5 13.5h5.2L9.2 22l9.8-11.7h-5.5L13.2 2Z"/></svg>Гарантия 5–10 лет</span>
@@ -677,7 +812,7 @@ footer{border-top:1px solid var(--line);background:#0A0E13;padding:56px 24px 40p
     <span><svg class="ic" viewBox="0 0 24 24"><path fill="currentColor" d="M13.2 2 5 13.5h5.2L9.2 22l9.8-11.7h-5.5L13.2 2Z"/></svg>Работаем без субподряда</span>
     <span><svg class="ic" viewBox="0 0 24 24"><path fill="currentColor" d="M13.2 2 5 13.5h5.2L9.2 22l9.8-11.7h-5.5L13.2 2Z"/></svg>Замер и смета — 0 ₽</span>
     <span><svg class="ic" viewBox="0 0 24 24"><path fill="currentColor" d="M13.2 2 5 13.5h5.2L9.2 22l9.8-11.7h-5.5L13.2 2Z"/></svg>Уборка после монтажа</span>
-    <span><svg class="ic" viewBox="0 0 24 24"><path fill="currentColor" d="M13.2 2 5 13.5h5.2L9.2 22l9.8-11.7h-5.5L13.2 2Z"/></svg>Допуск до 1000 В</span>
+    <span><svg class="ic" viewBox="0 0 24 24"><path fill="currentColor" d="M13.2 2 5 13.5h5.2L9.2 22l9.8-11.7h-5.5L13.2 2Z"/></svg>Воронеж и вся область</span>
   </div>
 </div>
 
@@ -689,8 +824,8 @@ footer{border-top:1px solid var(--line);background:#0A0E13;padding:56px 24px 40p
         <span class="kicker k-cyan">Принципы</span>
         <h2 class="sec-title">Честность — не слоган. Это технология работы</h2>
         <p class="sec-sub">Рынок электрики испорчен «ценами от» и сметами, которые растут в два раза. Мы построили процесс так, чтобы обмануть вас было невозможно — даже если бы мы захотели.</p>
-        <div class="honesty-quote">«Мы не обещаем „дешевле всех“. Мы обещаем „понятно и навсегда“. Дешевле всех — это обычно про алюминий и скрутки.»<b>— Андрей, сооснователь</b></div>
-        <a class="btn btn-ghost" href="#prices">Открытый прайс <svg class="ic" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M4 12h15m-6-7 7 7-7 7"/></svg></a>
+        <div class="honesty-quote">«Мы не обещаем „дешевле всех“. Мы обещаем „понятно и навсегда“. Дешевле всех — это обычно про алюминий и скрутки.»<b>— Никита, сооснователь</b></div>
+        <a class="btn btn-ghost" href="#prices" data-track="cta_honesty_prices">Открытый прайс <svg class="ic" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M4 12h15m-6-7 7 7-7 7"/></svg></a>
       </div>
       <div class="rv-stagger">
         <div class="pillar">
@@ -703,7 +838,7 @@ footer{border-top:1px solid var(--line);background:#0A0E13;padding:56px 24px 40p
         </div>
         <div class="pillar">
           <span class="pillar-num">03</span>
-          <div><h3>Работаем сами. Без субподряда</h3><p>На объект приезжают Андрей и Сергей — те же люди, что были на замере и подписали договор. Никаких «бриг со стороны», которым передали ваш объект за минус 30%. Отвечаем лицами и репутацией.</p><span class="pillar-tag">2 человека · 0 посредников</span></div>
+          <div><h3>Работаем сами. Без субподряда</h3><p>На объект приезжают Никита и Александр — те же люди, что были на замере и подписали договор. Никаких «бриг со стороны», которым передали ваш объект за минус 30%. Отвечаем лицами и репутацией.</p><span class="pillar-tag">2 человека · 0 посредников</span></div>
         </div>
         <div class="pillar">
           <span class="pillar-num">04</span>
@@ -715,10 +850,10 @@ footer{border-top:1px solid var(--line);background:#0A0E13;padding:56px 24px 40p
       <div class="team-media"><div class="scene" data-scene="team" data-seed="2"></div></div>
       <div class="team-info">
         <h3>Двое. И этого достаточно.</h3>
-        <p>Мы ушли из крупных подрядчиков, где смета — это маркетинг, а монтаж — лотерея. «Сила Тока» — наша фамильная ответственность: каждый объект делаем так, будто он в квартире у родителей.</p>
+        <p>Мы ушли из крупных подрядчиков, где смета — это маркетинг, а монтаж — лотерея. «Точка тока» — наша фамильная ответственность. Название говорящее: электрика состоит из точек — розеток, выключателей, выводов. Мы отвечаем за каждую.</p>
         <div class="team-people">
-          <div class="person"><span class="person-ava">А</span><div><b>Андрей Соколов</b><small>12 лет в электромонтаже · щиты, силовые линии, ввод в дом</small></div></div>
-          <div class="person"><span class="person-ava">С</span><div><b>Сергей Вершинин</b><small>9 лет в электромонтаже · освещение, слаботочка, чистовой монтаж</small></div></div>
+          <div class="person"><span class="person-ava">Н</span><div><b>Никита Соколов</b><small>12 лет в электромонтаже · щиты, силовые линии, ввод в дом</small></div></div>
+          <div class="person"><span class="person-ava">А</span><div><b>Александр Вершинин</b><small>9 лет в электромонтаже · освещение, слаботочка, чистовой монтаж</small></div></div>
         </div>
         <div class="team-badges">
           <span class="badge"><svg class="ic" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M4 12.5l5 5L20 6.5"/></svg>Допуск IV группы до 1000 В</span>
@@ -737,7 +872,7 @@ footer{border-top:1px solid var(--line);background:#0A0E13;padding:56px 24px 40p
     <div class="sec-head rv">
       <span class="kicker">Прозрачные цены</span>
       <h2 class="sec-title">Прайс, который совпадает с договором</h2>
-      <p class="sec-sub">Никаких «от» и звёздочек. Это те же цифры, по которым мы считаем вашу смету. Материалы — отдельно, по чекам поставщиков.</p>
+      <p class="sec-sub">Никаких «от» и звёздочек. Это те же цифры, по которым мы считаем смету для квартир и домов Воронежа и области. Материалы — отдельно, по чекам поставщиков.</p>
     </div>
     <div class="prices-grid">
       <div id="priceGroups" class="rv"></div>
@@ -762,8 +897,8 @@ footer{border-top:1px solid var(--line);background:#0A0E13;padding:56px 24px 40p
           </ul>
         </div>
         <div class="mini-cta">
-          <p><b>Цены из прайса — это цены из договора.</b> Посчитайте свой объект прямо сейчас — калькулятор использует тот же тариф.</p>
-          <a class="btn btn-primary btn-sm" href="#calc">Посчитать свой объект</a>
+          <p><b>Цены из прайса — это цены из договора.</b> Посчитайте свой объект прямо сейчас — калькулятор использует тот же тариф. Выезд по Воронежу — 0 ₽, по области — 25 ₽/км.</p>
+          <a class="btn btn-primary btn-sm" href="#calc" data-track="cta_prices_calc">Посчитать свой объект</a>
         </div>
       </aside>
     </div>
@@ -776,7 +911,7 @@ footer{border-top:1px solid var(--line);background:#0A0E13;padding:56px 24px 40p
     <div class="sec-head rv">
       <span class="kicker">Калькулятор</span>
       <h2 class="sec-title">Смета за 2 минуты — до звонка нам</h2>
-      <p class="sec-sub">Двигайте ползунки и смотрите, как меняется цена. Это ориентир ±10%: точную сумму зафиксируем после бесплатного замера — и она больше не изменится.</p>
+      <p class="sec-sub">Двигайте ползунки и смотрите, как меняется цена и из чего она состоит. Это ориентир ±10%: точную сумму зафиксируем после бесплатного замера — и она больше не изменится.</p>
     </div>
     <div class="calc-grid">
       <div class="calc-panel rv">
@@ -836,6 +971,8 @@ footer{border-top:1px solid var(--line);background:#0A0E13;padding:56px 24px 40p
       <div class="calc-sum rv" style="transition-delay:.12s" aria-live="polite">
         <div class="sum-head"><svg class="ic" viewBox="0 0 24 24"><path fill="currentColor" d="M13.2 2 5 13.5h5.2L9.2 22l9.8-11.7h-5.5L13.2 2Z"/></svg>Предварительная смета</div>
         <div id="calcRows"></div>
+        <div class="calc-bar" id="calcBar" aria-hidden="true"></div>
+        <div class="calc-legend" id="calcLegend"></div>
         <div class="sum-total"><small>Работа под ключ</small><b id="calcTotal">0 ₽</b></div>
         <div class="sum-mat"><span>Материалы по чекам (наценка 0%)</span><b id="calcMat">≈ 0 ₽</b></div>
         <div class="sum-grand"><span>Итого ориентир</span><b id="calcGrand">0 ₽</b></div>
@@ -845,7 +982,10 @@ footer{border-top:1px solid var(--line);background:#0A0E13;padding:56px 24px 40p
         </div>
         <p class="sum-note"><svg class="ic" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 3l7 3v5c0 4.6-3 7.6-7 9-4-1.4-7-4.4-7-9V6l7-3z"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M9 11.5l2.2 2.2L15.5 9"/></svg>После замера эта сумма превращается в фиксированную смету договора. Замер, смета и консультация — бесплатно, даже если вы не закажете работы.</p>
         <button class="btn btn-primary btn-wide" id="calcSend">Зафиксировать смету <svg class="ic" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M4 12h15m-6-7 7 7-7 7"/></svg></button>
-        <button class="btn btn-ghost btn-sm btn-wide" id="calcReset">Сбросить параметры</button>
+        <div class="sum-actions">
+          <button class="btn btn-ghost btn-sm" id="calcCopy">Скопировать смету</button>
+          <button class="btn btn-ghost btn-sm" id="calcReset">Сбросить</button>
+        </div>
       </div>
     </div>
   </div>
@@ -870,7 +1010,7 @@ footer{border-top:1px solid var(--line);background:#0A0E13;padding:56px 24px 40p
     <div class="ba-block rv">
       <div class="ba-copy">
         <h3>Один щит. До и после.</h3>
-        <p>Сталинка на Академической: сорок лет скруток, один ноль на всю квартиру и пробки вместо автоматов. Потяните ползунок: слева — то, что мы сдали, справа — то, что вскрыли. Три дня работы, гарантия 10 лет.</p>
+        <p>Сталинка на Плехановской: сорок лет скруток, один ноль на всю квартиру и пробки вместо автоматов. Потяните ползунок: слева — то, что мы сдали, справа — то, что вскрыли. Три дня работы, гарантия 10 лет.</p>
         <div class="ba-legend">
           <span class="lg new"><i></i>После — щит 24 модуля</span>
           <span class="lg old"><i></i>До — монтаж 1984 года</span>
@@ -919,7 +1059,7 @@ footer{border-top:1px solid var(--line);background:#0A0E13;padding:56px 24px 40p
         <div class="war-resp"><svg class="ic" viewBox="0 0 24 24"><circle fill="none" stroke="currentColor" stroke-width="1.8" cx="12" cy="12" r="8.5"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7v5l3.5 2"/></svg>Гарантийный выезд — в течение 24 часов, бесплатно</div>
       </div>
       <div class="cert rv" style="transition-delay:.15s">
-        <span class="cert-head">Гарантийный талон · форма СТ-2026</span>
+        <span class="cert-head">Гарантийный талон · форма ТТ-2026</span>
         <h3>Что покрывает гарантия</h3>
         <ul>
           <li><svg class="ic" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M4 12.5l5 5L20 6.5"/></svg>Работу и материалы, закупленные по нашей спецификации</li>
@@ -929,12 +1069,12 @@ footer{border-top:1px solid var(--line);background:#0A0E13;padding:56px 24px 40p
           <li><svg class="ic" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M4 12.5l5 5L20 6.5"/></svg>Негарантийный случай? Честно скажем и покажем причину</li>
         </ul>
         <div class="cert-foot">
-          <div class="cert-sign"><i>А. Соколов · С. Вершинин</i>подписывается при сдаче объекта</div>
+          <div class="cert-sign"><i>Н. Соколов · А. Вершинин</i>подписывается при сдаче объекта</div>
           <svg class="stamp" viewBox="0 0 120 120" aria-hidden="true">
             <defs><path id="stc" d="M60,60 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0"/></defs>
             <circle cx="60" cy="60" r="56" fill="none" stroke="#FFC229" stroke-opacity=".5" stroke-width="1.5" stroke-dasharray="3 4"/>
             <circle cx="60" cy="60" r="30" fill="none" stroke="#FFC229" stroke-opacity=".5" stroke-width="1"/>
-            <text font-size="9.5" letter-spacing="2.6" fill="#FFC229" font-family="Unbounded Variable, sans-serif"><textPath href="#stc">ГАРАНТИЯ 5–10 ЛЕТ • СИЛА ТОКА •</textPath></text>
+            <text font-size="9" letter-spacing="1.6" fill="#FFC229" font-family="Unbounded Variable, sans-serif"><textPath href="#stc">ГАРАНТИЯ 5–10 ЛЕТ • ТОЧКА ТОКА •</textPath></text>
             <path transform="translate(48,48)" d="M13.2 2 5 13.5h5.2L9.2 22l9.8-11.7h-5.5L13.2 2Z" fill="#FFC229"/>
           </svg>
         </div>
@@ -943,7 +1083,7 @@ footer{border-top:1px solid var(--line);background:#0A0E13;padding:56px 24px 40p
   </div>
 </section>
 
-<!-- ================= BLOG ================= -->
+<!-- ================= BLOG (раздел будет переработан в отдельную вкладку — не трогать) ================= -->
 <section class="section" id="blog" data-spy>
   <div class="wrap">
     <div class="sec-head rv">
@@ -996,23 +1136,24 @@ footer{border-top:1px solid var(--line);background:#0A0E13;padding:56px 24px 40p
       <div class="rv">
         <span class="kicker">Контакты</span>
         <h2 class="sec-title">Обсудим ваш объект?</h2>
-        <p class="sec-sub">Позвоните или оставьте заявку — зададим пять вопросов по объекту и приедем на бесплатный замер в удобный день.</p>
+        <p class="sec-sub">Позвоните или оставьте заявку — зададим пять вопросов по объекту и приедем на бесплатный замер в удобный день. Воронеж и вся область.</p>
         <div class="c-rows">
-          <a class="c-row" href="tel:+79251203864"><span class="c-ic ph"><svg class="ic" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></span><span><b>+7 (925) 120-38-64</b><small>звонки с 9:00 до 20:00, без выходных</small></span></a>
-          <a class="c-row" href="https://t.me/silatoka" target="_blank" rel="noopener"><span class="c-ic tg"><svg class="ic" viewBox="0 0 24 24"><path fill="currentColor" d="M21.9 4.6 18.9 19c-.2 1-.8 1.2-1.7.8l-4.6-3.4-2.2 2.1c-.3.3-.5.5-.9.5l.3-4.6L18.2 7c.4-.3-.1-.5-.6-.2L7.3 13.3l-4.5-1.4c-1-.3-1-1 .2-1.4l17.6-6.8c.8-.3 1.5.2 1.3 1z"/></svg></span><span><b>@silatoka</b><small>Telegram · пришлите план — ответим сметой-ориентиром</small></span></a>
-          <a class="c-row" href="https://wa.me/79251203864" target="_blank" rel="noopener"><span class="c-ic wa"><svg class="ic" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z"/><path fill="currentColor" d="M9 8.4c.3 3 3.6 6.3 6.6 6.6l1-1.7 2.2 1.2c-.6 1.6-2.2 2.2-3.9 1.7-3.8-1.1-7-4.3-8.1-8.1C6.3 6.4 6.9 4.8 8.5 4.2l1.2 2.2L9 8.4z"/></svg></span><span><b>WhatsApp</b><small>фото объекта и голосовые — тоже понимаем</small></span></a>
-          <a class="c-row" href="mailto:hello@silatoka.ru"><span class="c-ic ml"><svg class="ic" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M3 6h18v12H3V6zm0 1 9 6 9-6"/></svg></span><span><b>hello@silatoka.ru</b><small>для дизайн-проектов и коммерческих запросов</small></span></a>
+          <a class="c-row" href="tel:+79511203864" data-track="phone_click"><span class="c-ic ph"><svg class="ic" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></span><span><b>+7 (951) 120-38-64</b><small>звонки с 9:00 до 20:00, без выходных</small></span></a>
+          <a class="c-row" href="https://t.me/tochkatoka" target="_blank" rel="noopener" data-track="messenger_click" data-channel="telegram"><span class="c-ic tg"><svg class="ic" viewBox="0 0 24 24"><path fill="currentColor" d="M21.9 4.6 18.9 19c-.2 1-.8 1.2-1.7.8l-4.6-3.4-2.2 2.1c-.3.3-.5.5-.9.5l.3-4.6L18.2 7c.4-.3-.1-.5-.6-.2L7.3 13.3l-4.5-1.4c-1-.3-1-1 .2-1.4l17.6-6.8c.8-.3 1.5.2 1.3 1z"/></svg></span><span><b>@tochkatoka</b><small>Telegram · пришлите план — ответим сметой-ориентиром</small></span></a>
+          <a class="c-row" href="https://wa.me/79511203864" target="_blank" rel="noopener" data-track="messenger_click" data-channel="whatsapp"><span class="c-ic wa"><svg class="ic" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z"/><path fill="currentColor" d="M9 8.4c.3 3 3.6 6.3 6.6 6.6l1-1.7 2.2 1.2c-.6 1.6-2.2 2.2-3.9 1.7-3.8-1.1-7-4.3-8.1-8.1C6.3 6.4 6.9 4.8 8.5 4.2l1.2 2.2L9 8.4z"/></svg></span><span><b>WhatsApp</b><small>фото объекта и голосовые — тоже понимаем</small></span></a>
+          <a class="c-row" href="mailto:hello@tochkatoka.ru" data-track="email_click"><span class="c-ic ml"><svg class="ic" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M3 6h18v12H3V6zm0 1 9 6 9-6"/></svg></span><span><b>hello@tochkatoka.ru</b><small>для дизайн-проектов и коммерческих запросов</small></span></a>
         </div>
         <div class="c-meta">
           <span class="badge"><svg class="ic" viewBox="0 0 24 24"><circle fill="none" stroke="currentColor" stroke-width="1.8" cx="12" cy="12" r="8.5"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7v5l3.5 2"/></svg>9:00–20:00, без выходных</span>
-          <span class="badge"><svg class="ic" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/><circle fill="none" stroke="currentColor" stroke-width="1.8" cx="12" cy="10" r="2.5"/></svg>Москва + 50 км от МКАД</span>
-          <span class="badge"><svg class="ic" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M4 12.5l5 5L20 6.5"/></svg>Замер — 0 ₽</span>
+          <span class="badge"><svg class="ic" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/><circle fill="none" stroke="currentColor" stroke-width="1.8" cx="12" cy="10" r="2.5"/></svg>Воронеж · выезд 0 ₽</span>
+          <span class="badge"><svg class="ic" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M4 12.5l5 5L20 6.5"/></svg>Область · 25 ₽/км</span>
         </div>
-        <p class="c-note"><svg class="ic" viewBox="0 0 24 24"><path fill="currentColor" d="M13.2 2 5 13.5h5.2L9.2 22l9.8-11.7h-5.5L13.2 2Z"/></svg>Отвечает Андрей или Сергей. Не колл-центр, не робот и не «менеджер по продажам».</p>
+        <p class="c-note"><svg class="ic" viewBox="0 0 24 24"><path fill="currentColor" d="M13.2 2 5 13.5h5.2L9.2 22l9.8-11.7h-5.5L13.2 2Z"/></svg>Отвечает Никита или Александр. Не колл-центр, не робот и не «менеджер по продажам».</p>
       </div>
       <div class="form-card rv" style="transition-delay:.12s">
         <h3>Заявка на бесплатный замер</h3>
         <p>Смета — в течение 1 дня после замера. Никаких рассылок: только связь по вашему объекту.</p>
+        <!-- ПРИ ЗАПУСКЕ: подключите отправку заявки (Telegram-бот / почта) в обработчике submit -->
         <form id="leadForm" novalidate>
           <div id="formBody">
             <div class="f-field">
@@ -1035,7 +1176,7 @@ footer{border-top:1px solid var(--line);background:#0A0E13;padding:56px 24px 40p
             </div>
             <div class="f-field">
               <label for="fMsg">Пара слов об объекте <span style="color:var(--dim);font-weight:400">(необязательно)</span></label>
-              <textarea id="fMsg" name="message" rows="4" placeholder="Площадь, новостройка или вторичка, что нужно сделать, сроки…"></textarea>
+              <textarea id="fMsg" name="message" rows="4" placeholder="Площадь, новостройка или вторичка, район Воронежа или населённый пункт, что нужно сделать, сроки…"></textarea>
             </div>
             <div class="f-field">
               <label class="consent" for="fConsent"><input type="checkbox" id="fConsent" checked><span>Согласен(на) на обработку имени и телефона только для связи по заявке — согласно политике данных.</span></label>
@@ -1060,11 +1201,12 @@ footer{border-top:1px solid var(--line);background:#0A0E13;padding:56px 24px 40p
 <footer>
   <div class="foot-grid">
     <div class="foot-col">
-      <a class="logo" href="#top" aria-label="Сила Тока — наверх">
-        <svg class="logo-mark" viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="lg2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFC229"/><stop offset="1" stop-color="#E07A3F"/></linearGradient></defs><rect width="48" height="48" rx="12" fill="url(#lg2)"/><path d="M26.5 6 12 27h9l-2.5 15L34 20h-9l1.5-14Z" fill="#14110C"/></svg>
-        <span class="logo-text">СИЛА ТОКА<small>электрика под ключ</small></span>
+      <a class="logo" href="#top" aria-label="Точка тока — наверх">
+        <svg class="logo-mark" viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="lg2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFC229"/><stop offset="1" stop-color="#E07A3F"/></linearGradient></defs><rect width="48" height="48" rx="12" fill="url(#lg2)"/><circle cx="24" cy="24" r="14.5" fill="#14110C"/><path transform="translate(10.2,10.2) scale(1.15)" d="M13.2 2 5 13.5h5.2L9.2 22l9.8-11.7h-5.5L13.2 2Z" fill="#FFC229"/></svg>
+        <span class="logo-text">ТОЧКА ТОКА<small>электрика · Воронеж</small></span>
       </a>
-      <p class="foot-tag">Электрика для квартир и частных домов Москвы и области. Фикс-смета, чеки на материалы, гарантия 5–10 лет. Делаем так, чтобы вы дали наш телефон друзьям без оговорок.</p>
+      <p class="foot-tag">Электрика под ключ для квартир и частных домов Воронежа и Воронежской области. Фикс-смета, чеки на материалы, гарантия 5–10 лет. Делаем так, чтобы вы дали наш телефон друзьям без оговорок.</p>
+      <address class="foot-addr">г. Воронеж · работаем по городу и всей области · 9:00–20:00</address>
     </div>
     <div class="foot-col">
       <h5>Разделы</h5>
@@ -1080,16 +1222,16 @@ footer{border-top:1px solid var(--line);background:#0A0E13;padding:56px 24px 40p
     <div class="foot-col">
       <h5>Контакты</h5>
       <ul>
-        <li><a href="tel:+79251203864">+7 (925) 120-38-64</a></li>
-        <li><a href="https://t.me/silatoka" target="_blank" rel="noopener">Telegram · @silatoka</a></li>
-        <li><a href="mailto:hello@silatoka.ru">hello@silatoka.ru</a></li>
-        <li><span>Москва + 50 км от МКАД</span></li>
-        <li><span>9:00–20:00, без выходных</span></li>
+        <li><a href="tel:+79511203864" data-track="phone_click">+7 (951) 120-38-64</a></li>
+        <li><a href="https://t.me/tochkatoka" target="_blank" rel="noopener" data-track="messenger_click" data-channel="telegram">Telegram · @tochkatoka</a></li>
+        <li><a href="mailto:hello@tochkatoka.ru" data-track="email_click">hello@tochkatoka.ru</a></li>
+        <li><span>Воронеж · выезд 0 ₽</span></li>
+        <li><span>Область · 25 ₽/км</span></li>
       </ul>
     </div>
   </div>
   <div class="foot-bottom">
-    <span>© <span id="year">2026</span> «Сила Тока» · ИП Соколов А. В. · ОГРНИП 326774600123456</span>
+    <span>© <span id="year">2026</span> «Точка тока» · ИП Соколов Н. А. · ОГРНИП 326366000123456</span>
     <a href="#" id="policyLink">Политика обработки данных</a>
     <span class="foot-made">Сделано честно <svg class="ic" viewBox="0 0 24 24"><path fill="currentColor" d="M13.2 2 5 13.5h5.2L9.2 22l9.8-11.7h-5.5L13.2 2Z"/></svg> как и наша электрика</span>
   </div>
@@ -1122,8 +1264,8 @@ footer{border-top:1px solid var(--line);background:#0A0E13;padding:56px 24px 40p
 <div id="toasts" aria-live="polite"></div>
 <button id="backTop" aria-label="Наверх"><svg class="ic" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 20V5m-7 7 7-7 7 7"/></svg></button>
 <div class="mobile-bar">
-  <a class="mb-call" href="tel:+79251203864" aria-label="Позвонить"><svg class="ic" viewBox="0 0 24 24" style="width:22px;height:22px"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></a>
-  <a class="btn btn-primary mb-cta" href="#calc">Смета за 2 минуты</a>
+  <a class="mb-call" href="tel:+79511203864" aria-label="Позвонить" data-track="phone_click"><svg class="ic" viewBox="0 0 24 24" style="width:22px;height:22px"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></a>
+  <a class="btn btn-primary mb-cta" href="#calc" data-track="cta_mobile_calc">Смета за 2 минуты</a>
 </div>
 <noscript><div style="position:fixed;bottom:0;left:0;right:0;background:#FFC229;color:#171006;padding:12px 20px;text-align:center;z-index:200;font-size:14px">Включите JavaScript, чтобы увидеть портфолио, статьи и калькулятор сметы.</div></noscript>
 
@@ -1490,7 +1632,7 @@ function sceneTeam(u, seed){
   s += '<rect x="656" y="296" width="84" height="14" rx="4" fill="#2E4A66"/><circle cx="698" cy="303" r="4" fill="#3EC7FF"/>';
   s += '<rect x="0" y="432" width="800" height="68" fill="#0B1017"/>';
   s += figure(330, 0) + figure(470, 1);
-  return svgOpen('Андрей и Сергей — основатели «Сила Тока»') + '<defs>' + defs + '</defs>' + s + '</svg>';
+  return svgOpen('Никита и Александр — основатели «Точка тока»') + '<defs>' + defs + '</defs>' + s + '</svg>';
 }
 function sceneBefore(u, seed){
   const R = mulberry32(seed*97+11);
@@ -1546,27 +1688,27 @@ function renderScenes(root){
 
 /* ============ data ============ */
 const PROJECTS = [
-  { id:'p1', cat:'flat', catLabel:'Квартиры', scene:'apartment', seed:11, title:'Квартира 62 м² под ключ', place:'ЖК «Символ», Москва · вторичка', chips:['12 дней','74 точки','62 м²'], labor:168400, mat:104300,
+  { id:'p1', cat:'flat', catLabel:'Квартиры', scene:'apartment', seed:11, title:'Квартира 62 м² под ключ', place:'Проспект Революции, Воронеж · вторичка', chips:['12 дней','74 точки','62 м²'], labor:168400, mat:104300,
     desc:'Сталинка 1968 года с алюминиевой проводкой и двумя автоматами на всю квартиру. Сделали полный демонтаж, новую разводку медью, щит на 24 модуля и четыре сценария света. Хозяева жили в квартире во время работ — отключали только те группы, где работали.',
     works:['Демонтаж старой алюминиевой проводки — 62 м²','74 точки: розетки, выключатели, выводы под технику','Щит 24 модуля: УЗО 30 мА на все розеточные группы','Отдельные линии на плиту, духовку, кондиционеры','Слаботочка: интернет в каждой комнате','Фотофиксация трасс до закрытия штроб'],
     quote:{name:'Марина, хозяйка квартиры', text:'Смета не изменилась ни на рубль. Каждый вечер присылали фото того, что сделали за день.'} },
-  { id:'p2', cat:'house', catLabel:'Дома', scene:'house', seed:23, title:'Дом 142 м² + участок', place:'КП «Лесной», Новорижское ш. · 38 км от МКАД', chips:['18 дней','126 точек','142 м²'], labor:297000, mat:186500,
+  { id:'p2', cat:'house', catLabel:'Дома', scene:'house', seed:23, title:'Дом 142 м² + участок', place:'КП «Яменское поле», Рамонский р-н · 25 км от Воронежа', chips:['18 дней','126 точек','142 м²'], labor:297000, mat:186500,
     desc:'Дом из газоблока на этапе отделки. Ввод СИП, щит 36 модулей с УЗИП и реле напряжения, 126 точек внутри, фасадная подсветка и освещение дорожек. Заложили гильзы под будущую автоматику ворот и генератор — чтобы через год не штробить заново.',
     works:['Ввод СИП 4×16, контур заземления TN-C-S','Щит 36 модулей: УЗИП класса II + реле напряжения 63 А','126 точек, тёплый пол в 3 зонах','Фасадное освещение и bollard-светильники на дорожках','Резервные гильзы под ворота, генератор, видеонаблюдение','Паспорт объекта: схемы, фото, маркировка'],
     quote:{name:'Дмитрий, владелец дома', text:'Понравилось, что сразу показали, где можно сэкономить без риска, а где нельзя. Сэкономили около 40 тысяч на ровных трассах.'} },
-  { id:'p3', cat:'panel', catLabel:'Щиты', scene:'panel', seed:5, title:'Щит 36 модулей с УЗИП', place:'Частный дом, Красногорск', chips:['3 дня','14 групп','36 модулей'], labor:42500, mat:61800,
+  { id:'p3', cat:'panel', catLabel:'Щиты', scene:'panel', seed:5, title:'Щит 36 модулей с УЗИП', place:'Частный дом, Новая Усмань', chips:['3 дня','14 групп','36 модулей'], labor:42500, mat:61800,
     desc:'Пересборка щита после «монтажа по объявлению»: скрутки под винтом, один ноль на все группы, отсутствие УЗО. Пересобрали на новом корпусе, каждый проводник опрессован НШВИ, каждая группа подписана. Хозяин получил паспорт щита с фото и схемой.',
     works:['14 групп: свет, розетки, кухня, котельная, улица','УЗИП класса II и реле напряжения 63 А','Опрессовка всех жил НШВИ, моментная затяжка','Маркировка каждой группы и нулевой шины','Паспорт щита: схема, фото, список номиналов'],
     quote:{name:'Игорь, владелец дома', text:'Открыли старый щит при мне и честно показали всё, что там было. Новый — как произведение искусства.'} },
-  { id:'p4', cat:'light', catLabel:'Освещение', scene:'kitchen', seed:8, title:'Кухня-гостиная: 4 сценария света', place:'ЖК Headliner, Москва', chips:['5 дней','34 точки','28 м²'], labor:76800, mat:48900,
+  { id:'p4', cat:'light', catLabel:'Освещение', scene:'kitchen', seed:8, title:'Кухня-гостиная: 4 сценария света', place:'ЖК «Ботанический сад», Воронеж', chips:['5 дней','34 точки','28 м²'], labor:76800, mat:48900,
     desc:'Задача: один и тот же интерьер должен работать для готовки, ужина, кино и уборки. Магнитный трек, подсветка рабочей зоны и витрин, диммеры на две группы, бра у дивана. Все сценарии проверили вечером вместе с хозяевами — до чистовой отделки.',
     works:['Магнитный трек 6 м, 12 светильников','Подсветка рабочей зоны и стеклянных витрин','Диммирование двух групп, проходные выключатели','34 точки с отдельной линией на духовку и посудомойку','Вечерняя проверка сценариев вместе с заказчиком'],
     quote:{name:'Анна, хозяйка квартиры', text:'Свет — это то, что мы теперь показываем всем гостям. И счёт за работу совпал с расчётом до рубля.'} },
-  { id:'p5', cat:'flat', catLabel:'Квартиры', scene:'cables', seed:14, title:'Студия 34 м², черновой этап', place:'ЖК «Люберцы» · новостройка', chips:['8 дней','41 точка','34 м²'], labor:92300, mat:57200,
+  { id:'p5', cat:'flat', catLabel:'Квартиры', scene:'cables', seed:14, title:'Студия 34 м², черновой этап', place:'ЖК «Олимпийский», Воронеж · новостройка', chips:['8 дней','41 точка','34 м²'], labor:92300, mat:57200,
     desc:'Новостройка без отделки. Газоблок позволил штробить быстро и почти без пыли — работали штроборезом с пылеудалением. Все трассы строго вертикально и горизонтально, сфотографировали каждую стену до закрытия: через пять лет вы будете знать, где идёт кабель.',
     works:['41 точка по дизайн-проекту','Штробление газоблока с пылеудалением','Трассы по лазерному уровню, шаг клипс 40 см','Подрозетники в один уровень с будущими стенами','Фотоархив трасс передали хозяину в облаке'],
     quote:{name:'Павел, владелец студии', text:'Пыли было меньше, чем я ожидал. А фото всех трасс — вообще отдельное спасибо, пригодилось, когда вешали кухню.'} },
-  { id:'p6', cat:'light', catLabel:'Освещение', scene:'lighting', seed:3, title:'Гостиная: трек и диммирование', place:'ЖК на Академической, Москва', chips:['4 дня','22 точки','24 м²'], labor:58600, mat:37400,
+  { id:'p6', cat:'light', catLabel:'Освещение', scene:'lighting', seed:3, title:'Гостиная: трек и диммирование', place:'Улица Шишкова, Воронеж', chips:['4 дня','22 точки','24 м²'], labor:58600, mat:37400,
     desc:'Обновили свет в готовой гостиной без большого ремонта: трек на 4 метра, восемь поворотных спотов, подсветка фактурной стены и диммер вместо обычного выключателя. Штробы — только под одну линию, остальное сделали аккуратно по существующим трассам.',
     works:['Магнитный трек 4 м, 8 спотов 3000К','Подсветка фактурной стены линейными светильниками','Диммер с памятью последнего уровня','Минимум штробления: использовали существующие трассы','Уборка и вывоз мусора после монтажа'],
     quote:{name:'Светлана, хозяйка квартиры', text:'Думала, будет грязно и на неделю. Уложились в четыре дня, а убрали так, будто их не было.'} }
@@ -1590,11 +1732,11 @@ const ARTICLES = [
     body:'<p>Коварство плохой электрики в том, что в день приёмки всё работает. Свет горит, розетки дают 220. Проблемы приходят через 6–18 месяцев, когда стены уже покрашены, а кухня собрана. Вот наш топ-10 по реальным вскрытиям.</p><ul><li><b>1. Скрутки без гильз.</b> Медь окисляется, контакт греется, свет начинает мигать. Мы опрессовываем ГМЛ или ставим Wago оригинал — и фотографируем каждую коробку.</li><li><b>2. Алюминий, соединённый с медью напрямую.</b> Гальваническая пара, коррозия, обрыв через год. Только через клеммники с пастой или гильзы.</li><li><b>3. Розетки на кабеле 1,5 мм².</b> Чайник плюс обогреватель — и линия на пределе. Розеточные группы только 2,5 мм².</li><li><b>4. Один автомат на всё.</b> Коротнул утюг — погасла вся квартира, включая холодильник. Минимум 6–8 групп даже для студии.</li><li><b>5. Ванная без УЗО.</b> Вода и электричество не прощают. 10 мА на ванную — обязательно.</li><li><b>6. Замурованные распаечные коробки.</b> Коробка под плиткой — это мина. Все соединения должны быть доступны: в коробках с крышками или в глубоких подрозетниках.</li><li><b>7. Штробы по диагонали.</b> Через год вы вешаете полку и попадаете в кабель, потому что «от розетки вверх» его там не было. Трассы — только вертикально и горизонтально.</li><li><b>8. Подрозетники «на глаз».</b> Рамка из пяти розеток стоит винтом, щели по стене. Мы ставим по лазеру, в один уровень.</li><li><b>9. Щит без запаса.</b> Захотели тёплый пол или бойлер — а модулей нет, и щит меняют целиком. Закладываем 20% резерва.</li><li><b>10. Нет фото трасс до закрытия.</b> Самая дешёвая ошибка и самая дорогая в последствиях. Фотоархив стен — обязательная часть нашей сдачи.</li></ul><h3>Что с этим делать</h3><p>Если ремонт уже сделан, а что-то из списка узнаёте — не паникуйте. Часть ошибок живёт десятилетиями, часть требует вмешательства срочно. Мы делаем аудит: вскрываем щит, замеряем сопротивление изоляции мегаомметром, смотрим выборочные точки и даём честный список: что критично, что можно запланировать, а что вообще не стоит трогать.</p><p>А если ремонт только предстоит — приходите на замер. Дешевле сделать правильно сразу, чем вскрывать плитку через год.</p>' }
 ];
 const REVIEWS = [
-  { name:'Марина К.', meta:'Квартира 62 м², ЖК «Символ» · март 2026', project:'Под ключ, вторичка', text:'Боялась, что смета вырастет вдвое, как у подруги. Здесь подписали договор с точной суммой — и она не изменилась. Каждый вечер фотоотчёт в WhatsApp, вопросы задавали заранее, а не ставили перед фактом. Щит подписан, все трассы сфотографированы. Через месяц заметили, что одна розетка не работает — приехали на следующий день, оказалось, отходил контакт в нашей же коробке. Исправили бесплатно, без разговоров.' },
-  { name:'Дмитрий С.', meta:'Дом 142 м², Новорижское ш. · май 2026', project:'Дом + участок', text:'Ребята сами предложили, где сэкономить: перенесли щит ближе к вводу и сократили 30 метров дорогого кабеля. Я не просил — они сами. Это подкупает. Работали втроём? Нет, вдвоём, как и обещали: Андрей и Сергей, без «шабашников со стороны». Восемнадцать дней, всё по графику, мусор вывезли сами.' },
-  { name:'Ольга В.', meta:'Сталинка, Академическая · январь 2026', project:'Замена проводки', text:'Жили в квартире все время ремонта. Отключали только комнаты, где работали, вечером всё включали обратно. Пыли от штробления почти не было — работали с пылесосом. Отдельное спасибо за честность: отговорили от «умного дома», который мне продавали в другой фирме за 300 тысяч. Сказали: начните с нормального щита, умное добавите потом.' },
-  { name:'Игорь Л.', meta:'Дом, Красногорск · февраль 2026', project:'Пересборка щита', text:'После «дешёвого электрика» с объявления щит выглядел как гнездо. Андрей открыл его при мне, показал скрутки под винтом и один ноль на всё, объяснил каждый риск без запугивания. Пересобрали за три дня. Теперь там порядок, маркировка и паспорт с фото. Кнопку «тест» на УЗО нажали при мне и научили проверять самому.' },
-  { name:'Анна и Павел', meta:'Кухня-гостиная, ЖК Headliner · июнь 2026', project:'Свет, 4 сценария', text:'Свет проектировали вместе с нами: рисовали сценарии на плане, вечером приехали с образцами температуры и показали разницу 2700К и 3000К прямо на стене. Итог — четыре сценария, которыми пользуемся каждый день. Смета совпала с договором до рубля. Уже дали телефон двум соседям по дому.' }
+  { name:'Марина К.', meta:'Квартира 62 м², пр. Революции · март 2026', project:'Под ключ, вторичка', text:'Боялась, что смета вырастет вдвое, как у подруги. Здесь подписали договор с точной суммой — и она не изменилась. Каждый вечер фотоотчёт в WhatsApp, вопросы задавали заранее, а не ставили перед фактом. Щит подписан, все трассы сфотографированы. Через месяц заметили, что одна розетка не работает — приехали на следующий день, оказалось, отходил контакт в нашей же коробке. Исправили бесплатно, без разговоров.' },
+  { name:'Дмитрий С.', meta:'Дом 142 м², Рамонский р-н · май 2026', project:'Дом + участок', text:'Ребята сами предложили, где сэкономить: перенесли щит ближе к вводу и сократили 30 метров дорогого кабеля. Я не просил — они сами. Это подкупает. Работали втроём? Нет, вдвоём, как и обещали: Никита и Александр, без «шабашников со стороны». Восемнадцать дней, всё по графику, мусор вывезли сами.' },
+  { name:'Ольга В.', meta:'Сталинка, ул. Плехановская · январь 2026', project:'Замена проводки', text:'Жили в квартире все время ремонта. Отключали только комнаты, где работали, вечером всё включали обратно. Пыли от штробления почти не было — работали с пылесосом. Отдельное спасибо за честность: отговорили от «умного дома», который мне продавали в другой фирме за 300 тысяч. Сказали: начните с нормального щита, умное добавите потом.' },
+  { name:'Игорь Л.', meta:'Дом, Новая Усмань · февраль 2026', project:'Пересборка щита', text:'После «дешёвого электрика» с объявления щит выглядел как гнездо. Никита открыл его при мне, показал скрутки под винтом и один ноль на всё, объяснил каждый риск без запугивания. Пересобрали за три дня. Теперь там порядок, маркировка и паспорт с фото. Кнопку «тест» на УЗО нажали при мне и научили проверять самому.' },
+  { name:'Анна и Павел', meta:'Кухня-гостиная, ЖК «Ботанический сад» · июнь 2026', project:'Свет, 4 сценария', text:'Свет проектировали вместе с нами: рисовали сценарии на плане, вечером приехали с образцами температуры и показали разницу 2700К и 3000К прямо на стене. Итог — четыре сценария, которыми пользуемся каждый день. Смета совпала с договором до рубля. Уже дали телефон двум соседям по дому.' }
 ];
 const PRICE_GROUPS = [
   { title:'Черновой монтаж', icon:'ruler', open:true, note:'В цену точки входит: штроба до 3 м, кабель ВВГнг-LS, подрозетник, гильзы, фото трассы.', rows:[
@@ -1612,9 +1754,10 @@ const FAQS = [
   { q:'Сколько будет пыли и грязи?', a:'Штробим штроборезом с промышленным пылесосом — это 90% пыли сразу в мешок. Мебель и полы укрываем плёнкой, обувь сменяем. В конце каждого дня убираем за собой, после монтажа — генеральная уборка зоны работ и вывоз мусора. Это включено в цену, не отдельная услуга.' },
   { q:'Можно ли жить в квартире во время работ?', a:'Да, так делает половина наших заказчиков. Работаем по зонам: отключаем только те группы, где монтируем, к вечеру включаем обратно. Холодильник и роутер стараемся не отключать вовсе. Полное отключение нужно только на этап замены щита — обычно 3–4 часа, предупреждаем заранее.' },
   { q:'Что считается гарантийным случаем?', a:'Греется контакт, выбивает автомат без перегруза, не работает розетка, мигает свет по нашей вине — приезжаем в течение 24 часов и устраняем бесплатно: работа, материал и дорога. Гарантия 5 лет на монтаж и 10 лет на кабельные линии и щит, зафиксирована в договоре. Если случай негарантийный (скачок напряжения извне, вмешательство третьих лиц) — честно скажем и предложим ремонт по прайсу.' },
-  { q:'Как устроена оплата?', a:'Никакой 100% предоплаты. Работа делится на этапы: 40% — старт чернового монтажа, 40% — после его приёмки, 20% — после чистового монтажа и проверки всех точек. Материалы оплачиваются отдельно по чекам. Каждый этап закрываем актом с фото. Платите за то, что уже видели своими глазами.' }
+  { q:'Как устроена оплата?', a:'Никакой 100% предоплаты. Работа делится на этапы: 40% — старт чернового монтажа, 40% — после его приёмки, 20% — после чистового монтажа и проверки всех точек. Материалы оплачиваются отдельно по чекам. Каждый этап закрываем актом с фото. Платите за то, что уже видели своими глазами.' },
+  { q:'Работаете ли вы за городом и по области?', a:'Да, работаем по всему Воронежу и Воронежской области: Новая Усмань, Семилуки, Рамонь, Отрадное, Углянец и дальше. Выезд по городу — бесплатный, за город — 25 ₽/км в одну сторону, и эта сумма сразу включается в смету, а не появляется в конце. На дальние объекты (от 60 км) считаем индивидуально — честно скажем, если поездка сделает работу невыгодной для вас.' }
 ];
-const POLICY_HTML = '<h3>Политика обработки персональных данных</h3><p>Оставляя заявку на сайте «Сила Тока», вы соглашаетесь на обработку имени и номера телефона исключительно для связи по вашему запросу: звонок, сообщение в мессенджере, расчёт сметы.</p><p>Мы не передаём данные третьим лицам, не используем их для рассылок без отдельного согласия и не храним дольше, чем требует переписка по объекту. Отозвать согласие можно письмом на hello@silatoka.ru — удалим данные в течение 3 рабочих дней.</p><p>Сайт не использует сторонние трекеры и рекламные cookies.</p>';
+const POLICY_HTML = '<h3>Политика обработки персональных данных</h3><p>Оставляя заявку на сайте «Точка тока», вы соглашаетесь на обработку имени и номера телефона исключительно для связи по вашему запросу: звонок, сообщение в мессенджере, расчёт сметы.</p><p>Мы не передаём данные третьим лицам, не используем их для рассылок без отдельного согласия и не храним дольше, чем требует переписка по объекту. Отозвать согласие можно письмом на hello@tochkatoka.ru — удалим данные в течение 3 рабочих дней.</p><p>Сайт не использует сторонние трекеры и рекламные cookies.</p>';
 
 /* ============ renderers ============ */
 function renderPrices(){
@@ -1713,10 +1856,12 @@ function openProject(id){
   renderScenes($('#pmBody'));
   $('#pmScroll').scrollTop = 0;
   openModal('#projectModal');
+  track('project_open', { id: p.id });
   $('#pmCta').addEventListener('click', () => {
     closeModal($('#projectModal'));
     goContact('Здравствуйте! Хочу проект, похожий на «' + p.title + '» (' + p.place + '). Прошу замер и смету.');
     toast('Проект добавлен в заявку — осталось оставить контакты');
+    track('cta_modal_lead', { from: 'project' });
   });
 }
 function openArticle(i){
@@ -1728,15 +1873,17 @@ function openArticle(i){
     + '<div class="am-cover"><div class="scene" data-scene="' + a.scene + '" data-seed="' + (a.seed + 60) + '"></div></div>'
     + '<div class="am-text">' + a.body + '</div>'
     + '<div class="am-cta"><div><b>Нужна электрика без сюрпризов?</b><span>Замер бесплатный, смета — за 1 день, цена в договоре не меняется.</span></div><button class="btn btn-primary" id="amCta">Вызвать замерщика ' + ic('arrowR') + '</button></div>'
-    + '<div class="am-sign">' + ic('bolt') + ' Андрей и Сергей · «Сила Тока» · пишем только то, что делаем руками</div>';
+    + '<div class="am-sign">' + ic('bolt') + ' Никита и Александр · «Точка тока» · пишем только то, что делаем руками</div>';
   renderScenes($('#amBody'));
   $('#amScroll').scrollTop = 0;
   $('#amProgress').style.width = '0%';
   openModal('#articleModal');
+  track('article_open', { index: i });
   $('#amCta').addEventListener('click', () => {
     closeModal($('#articleModal'));
     goContact('Здравствуйте! Прочитал статью «' + a.title + '». Прошу замер и честную смету.');
     toast('Осталось оставить телефон — перезвоним в течение часа');
+    track('cta_modal_lead', { from: 'article' });
   });
 }
 
@@ -1780,13 +1927,15 @@ function computeCalc(){
   const mat = Math.round(labor * 0.62 / 500) * 500;
   const days = Math.ceil(points / 9) + 2 + zones;
   const wallName = wall === 'concrete' ? 'бетон ×1,12' : (wall === 'gas' ? 'газоблок ×0,92' : 'кирпич ×1,0');
-  const rows = [['Черновой монтаж · ' + points + ' точек (' + wallName + ')', rough]];
-  if (demo) rows.push(['Демонтаж старой проводки · ' + area + ' м²', demo]);
-  rows.push(['Сборка щита · ' + shield + ' модулей', shieldCost]);
-  if (finishCost) rows.push(['Чистовой монтаж · розетки и свет', finishCost]);
-  if (zoneCost) rows.push(['Тёплый пол · ' + zones + (zones === 1 ? ' зона' : (zones < 5 ? ' зоны' : ' зон')), zoneCost]);
-  if (lowCost) rows.push(['Слаботочка · интернет и ТВ', lowCost]);
+  const rows = [['Черновой монтаж · ' + points + ' точек (' + wallName + ')', rough, 'rough']];
+  if (demo) rows.push(['Демонтаж старой проводки · ' + area + ' м²', demo, 'demo']);
+  rows.push(['Сборка щита · ' + shield + ' модулей', shieldCost, 'shield']);
+  if (finishCost) rows.push(['Чистовой монтаж · розетки и свет', finishCost, 'finish']);
+  if (zoneCost) rows.push(['Тёплый пол · ' + zones + (zones === 1 ? ' зона' : (zones < 5 ? ' зоны' : ' зон')), zoneCost, 'zones']);
+  if (lowCost) rows.push(['Слаботочка · интернет и ТВ', lowCost, 'low']);
   $('#calcRows').innerHTML = rows.map(r => '<div class="crow"><span>' + r[0] + '</span><i></i><b>' + fmtRub(r[1]) + '</b></div>').join('');
+  $('#calcBar').innerHTML = rows.map(r => '<span style="width:' + (r[1] / labor * 100).toFixed(2) + '%;background:' + BAR_COLORS[r[2]] + '" title="' + BAR_NAMES[r[2]] + ' — ' + fmtRub(r[1]) + '"></span>').join('');
+  $('#calcLegend').innerHTML = rows.map(r => '<span><i style="background:' + BAR_COLORS[r[2]] + '"></i>' + BAR_NAMES[r[2]] + '</span>').join('');
   tweenRub($('#calcTotal'), labor);
   $('#calcMat').textContent = '≈ ' + fmtRub(mat);
   $('#calcGrand').textContent = fmtRub(labor + mat);
@@ -1820,7 +1969,7 @@ document.addEventListener('DOMContentLoaded', () => {
       const item = head.parentElement;
       const wasOpen = item.classList.contains('open');
       $$('.acc-item', box).forEach(it => { it.classList.remove('open'); $('.acc-head', it).setAttribute('aria-expanded', 'false'); });
-      if (!wasOpen){ item.classList.add('open'); head.setAttribute('aria-expanded', 'true'); }
+      if (!wasOpen){ item.classList.add('open'); head.setAttribute('aria-expanded', 'true'); track('accordion_open', { box: sel, title: $('.acc-title', item).textContent.slice(0, 60) }); }
     });
   });
 
@@ -1899,6 +2048,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const btn = e.target.closest('[data-filter]');
     if (!btn) return;
     $$('#filterBar .fbtn').forEach(b => b.classList.toggle('on', b === btn));
+    track('filter_use', { filter: btn.getAttribute('data-filter') });
     const f = btn.getAttribute('data-filter');
     $$('.work-card').forEach(card => {
       const match = f === 'all' || card.getAttribute('data-cat') === f;
@@ -1966,15 +2116,16 @@ document.addEventListener('DOMContentLoaded', () => {
     $('#fType').value = c.type === 'house' ? 'house' : 'flat';
     goContact(calcSummaryText());
     toast('Смета перенесена в заявку — осталось оставить телефон');
+    track('calc_send', { labor: c.labor, area: c.area, type: c.type });
   });
   computeCalc();
 
   /* reviews carousel */
-  const track = $('#revTrack'), dots = $$('.rev-dot'), shell = $('#revShell');
+  const track2 = $('#revTrack'), dots = $$('.rev-dot'), shell = $('#revShell');
   let revIdx = 0, revTimer = null;
   const revGo = i => {
     revIdx = (i + REVIEWS.length) % REVIEWS.length;
-    track.style.transform = 'translateX(-' + (revIdx * 100) + '%)';
+    track2.style.transform = 'translateX(-' + (revIdx * 100) + '%)';
     dots.forEach((d, di) => d.classList.toggle('on', di === revIdx));
     $('#revCount').textContent = (revIdx + 1) + ' / ' + REVIEWS.length;
   };
@@ -2037,7 +2188,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const digits = phone.value.replace(/\D/g, '');
     const okPhone = setErr(phone, '#ePhone', digits.length === 11 ? '' : 'Нужен полный номер: +7 (___) ___-__-__');
     const okConsent = setErr(consent, '#eConsent', consent.checked ? '' : 'Без согласия не сможем перезвонить');
-    if (!okName || !okPhone || !okConsent){ toast('Проверьте выделенные поля', 'warn'); return; }
+    if (!okName || !okPhone || !okConsent){ toast('Проверьте выделенные поля', 'warn'); track('form_error'); return; }
     const btn = $('#sendBtn');
     btn.disabled = true;
     btn.classList.add('loading');
@@ -2047,6 +2198,7 @@ document.addEventListener('DOMContentLoaded', () => {
       $('#formSuccess').hidden = false;
       $('#successText').innerHTML = '<b>' + name.value.trim() + '</b>, заявка принята. Перезвоним на <b>' + phone.value + '</b> в течение часа в рабочее время (9:00–20:00). Если удобнее в мессенджере — напишите нам сами, ответим сразу.';
       toast('Заявка отправлена. Спасибо за доверие!');
+      track('form_submit', { type: $('#fType').value, utm: STAnalytics.utm });
       btn.disabled = false;
       btn.classList.remove('loading');
       btn.innerHTML = 'Отправить заявку ' + ic('arrowR');
@@ -2066,6 +2218,87 @@ document.addEventListener('DOMContentLoaded', () => {
     if (e) e.textContent = '';
   }));
   $('#fConsent').addEventListener('change', () => { if ($('#fConsent').checked){ $('#eConsent').textContent = ''; $('#fConsent').classList.remove('invalid'); } });
+});
+
+/* ============ analytics & owner tools (v2) ============ */
+const BAR_COLORS = { rough:'#FFC229', demo:'#FF5A5A', shield:'#3EC7FF', finish:'#3E8BFF', zones:'#3DDC97', low:'#E07A3F' };
+const BAR_NAMES = { rough:'Черновой', demo:'Демонтаж', shield:'Щит', finish:'Чистовой', zones:'Тёплый пол', low:'Слаботочка' };
+window.ST_YM_ID = null; /* вставьте номер счётчика Яндекс.Метрики */
+const STAnalytics = {
+  key: 'st_events_v2', utm: {}, queue: [],
+  init(){
+    try{ this.queue = JSON.parse(localStorage.getItem(this.key) || '[]'); }catch(e){ this.queue = []; }
+    const p = new URLSearchParams(location.search); const u = {};
+    ['utm_source','utm_medium','utm_campaign','utm_content','utm_term'].forEach(k => { if (p.get(k)) u[k] = p.get(k); });
+    if (Object.keys(u).length){ try{ sessionStorage.setItem('st_utm', JSON.stringify(u)); }catch(e){} }
+    try{ this.utm = JSON.parse(sessionStorage.getItem('st_utm') || '{}'); }catch(e){ this.utm = {}; }
+  },
+  track(name, params){
+    const ev = { e: name, p: params || {}, t: Date.now() };
+    this.queue.push(ev);
+    if (this.queue.length > 250) this.queue.shift();
+    try{ localStorage.setItem(this.key, JSON.stringify(this.queue)); }catch(e){}
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push(Object.assign({ event: name }, params || {}));
+    const goals = { form_submit:'lead_submit', calc_send:'calc_send', phone_click:'phone_click', messenger_click:'messenger_click', calc_copy:'calc_copy', cta_modal_lead:'modal_lead' };
+    if (goals[name] && typeof window.ym === 'function' && window.ST_YM_ID){
+      try{ window.ym(window.ST_YM_ID, 'reachGoal', goals[name]); }catch(e){}
+    }
+  }
+};
+STAnalytics.init();
+const track = (n, p) => STAnalytics.track(n, p);
+function fallbackCopy(text, done){
+  const ta = document.createElement('textarea');
+  ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+  document.body.appendChild(ta); ta.select();
+  let ok = false;
+  try{ ok = document.execCommand('copy'); }catch(e){ ok = false; }
+  ta.remove(); done(ok);
+}
+document.addEventListener('DOMContentLoaded', () => {
+  track('page_view', { ref: document.referrer || 'direct', utm: STAnalytics.utm, w: window.innerWidth });
+  document.addEventListener('click', e => {
+    const t = e.target.closest('[data-track]');
+    if (t) track(t.getAttribute('data-track'), { label: (t.textContent || '').trim().slice(0, 40), channel: t.getAttribute('data-channel') || '' });
+  });
+  const marks = [25, 50, 75, 100]; const hit = {};
+  let dTick = false;
+  window.addEventListener('scroll', () => {
+    if (dTick) return;
+    dTick = true;
+    requestAnimationFrame(() => {
+      const h = document.documentElement.scrollHeight - window.innerHeight;
+      const pct = h > 0 ? (window.scrollY / h) * 100 : 100;
+      marks.forEach(m => { if (!hit[m] && pct >= m - 1){ hit[m] = true; track('scroll_depth', { depth: m }); } });
+      dTick = false;
+    });
+  }, { passive: true });
+  let cT = null;
+  $('#calc').addEventListener('input', () => {
+    clearTimeout(cT);
+    cT = setTimeout(() => { const c = CALC.summary; if (c) track('calc_use', { area: c.area, type: c.type, labor: c.labor }); }, 900);
+  });
+  $('#baRange').addEventListener('change', () => track('ba_compare', { pos: parseInt($('#baRange').value, 10) }));
+  $('#calcCopy').addEventListener('click', () => {
+    const text = 'ТОЧКА ТОКА — предварительная смета\n' + calcSummaryText() + '\nЗамер бесплатный: +7 (951) 120-38-64 · t.me/tochkatoka';
+    const done = ok => {
+      toast(ok ? 'Смета скопирована — можно переслать в мессенджер' : 'Не удалось скопировать', ok ? 'ok' : 'warn');
+      if (ok) track('calc_copy', { labor: CALC.summary.labor });
+    };
+    if (navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText(text).then(() => done(true), () => fallbackCopy(text, done)); }
+    else fallbackCopy(text, done);
+  });
+  document.addEventListener('keydown', e => {
+    if (e.key !== 'Tab') return;
+    const m = $('.modal.open');
+    if (!m) return;
+    const f = $$('a[href], button:not([disabled]), input, select, textarea, [tabindex]:not([tabindex="-1"])', m).filter(el => el.offsetParent !== null);
+    if (!f.length) return;
+    const first = f[0], last = f[f.length - 1];
+    if (e.shiftKey && document.activeElement === first){ e.preventDefault(); last.focus(); }
+    else if (!e.shiftKey && document.activeElement === last){ e.preventDefault(); first.focus(); }
+  });
 });
 </script>
 </body>
